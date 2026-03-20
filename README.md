@@ -191,7 +191,3 @@ Currently uses `gpt-4.1-mini`. To switch models, update the `OpenAI Chat Model` 
 ## 📄 License
 
 This project is open for personal use. Feel free to fork and extend it with additional tools and integrations!
-
----
-
-> Built with ❤️ using n8n — the fair-code workflow automation platform.
